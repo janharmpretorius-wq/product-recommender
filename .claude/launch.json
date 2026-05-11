@@ -1,0 +1,16 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "fnb-product-advisor",
+      "runtimeExecutable": "C:/Program Files/nodejs/node.exe",
+      "runtimeArgs": [
+        "C:/Users/Hestie Pretorius/OneDrive/Documents/Claude/Product Recommender/node_modules/vite/bin/vite.js",
+        "C:/Users/Hestie Pretorius/OneDrive/Documents/Claude/Product Recommender",
+        "--port",
+        "4200"
+      ],
+      "port": 4200
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+════════════════════════════════════════════════════════════════════════════════════════════════════
+                                   STANDARD BANK OF SOUTH AFRICA                                    
+                                          Business Banking                                          
+                      ACCOUNT STATEMENT — 01 FEBRUARY 2026 TO 28 FEBRUARY 2026                      
+════════════════════════════════════════════════════════════════════════════════════════════════════
+
+Account Holder :                                                         Thabo's Hardware & Tools CC
+Registration No:                                                                      2018/045678/23
+VAT Number     :                                                                          4890123456
+Address        :                                                                  45 Industrial Road
+                                                                                       Midrand, 1685
+                                                                               Gauteng, South Africa
+
+Account Number :                                                                          0023456789
+Account Type   :                                                            Business Current Account
+Branch         :                                                      Midrand Standard Bank Business
+Branch Code    :                                                                              051001
+SWIFT Code     :                                                                            SBZAZAJJ
+Statement Date :                                                                       01 March 2026
+Statement Period:                                               01 February 2026 to 28 February 2026
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+Opening Balance:                                                                   R       45,230.50
+────────────────────────────────────────────────────────────────────────────────────────────────────
+
+Date         Description                              Reference                 Debit       Credit        Balance
+────────────────────────────────────────────────────────────────────────────────────────────────────
+01/02/2026   DebiCheck — Santam Business Insurance    DO-2026-INS01          R 850.00                 R 44,380.50
+01/02/2026   DebiCheck — WesBank Vehicle Finance      DO-2026-VEH01        R 3,200.00                 R 41,180.50
+02/02/2026   Cash Deposit — Branch Teller             CDT-260202                        R 5,000.00    R 46,180.50
+03/02/2026   Online Payment — SA Wholesalers CC       INV-2026-1001        R 3,200.00                 R 42,980.50
+04/02/2026   Online Payment — Metro Power (Pty) Ltd   INV-2026-1002        R 1,800.00                 R 41,180.50
+05/02/2026   Standard Bank ATM Withdrawal (Midrand A  ATM-260205           R 1,500.00                 R 39,680.50
+05/02/2026   Incoming Payment — Big Build Supplies (  CR-20260205                      R 28,500.00    R 68,180.50
+06/02/2026   Online Payment — Makro Holdings Ltd      PO-45123             R 2,100.00                 R 66,080.50
+07/02/2026   Card Purchase — Engen Fuel — Midrand     POS-00321              R 680.00                 R 65,400.50
+08/02/2026   Cash Deposit — Branch Teller             CDT-260208                        R 5,000.00    R 70,400.50
+09/02/2026   Online Payment — Gauteng Freight (Pty)   GF-78901             R 4,500.00                 R 65,900.50
+10/02/2026   Online Payment — Toolpro Distributors C  INV-2026-1003        R 1,200.00                 R 64,700.50
+11/02/2026   Online Payment — Fixfast Supplies CC     INV-2026-1004          R 890.00                 R 63,810.50
+12/02/2026   Incoming Payment — ABC Construction CC   CR-20260212                      R 19,200.00    R 83,010.50
+13/02/2026   Standard Bank ATM Withdrawal (Midrand A  ATM-260213           R 1,500.00                 R 81,510.50
+14/02/2026   Online Payment — Builders Trade Centre   BTC-20145            R 5,600.00                 R 75,910.50
+15/02/2026   Cash Deposit — Branch Teller             CDT-260215                        R 5,000.00    R 80,910.50
+15/02/2026   DebiCheck — Telkom Business Line         DO-2026-TEL01          R 499.00                 R 80,411.50
+15/02/2026   DebiCheck — City of Tshwane Rates        DO-2026-MUNI01       R 1,200.00                 R 79,211.50
+16/02/2026   Card Purchase — Builders Warehouse Midr  POS-01234            R 2,340.00                 R 76,871.50
+17/02/2026   Online Payment — Hardware City CC        INV-2026-1005        R 3,100.00                 R 73,771.50
+18/02/2026   Online Payment — SA Wholesalers CC       INV-2026-1006        R 1,750.00                 R 72,021.50
+19/02/2026   Standard Bank ATM Withdrawal (Midrand M  ATM-260219           R 1,500.00                 R 70,521.50
+19/02/2026   Online Payment — Fixfast Supplies CC     INV-2026-1007        R 2,400.00                 R 68,121.50
+20/02/2026   Incoming Payment — Vaal Builders Mercha  CR-20260220                      R 22,000.00    R 90,121.50
+21/02/2026   Online Payment — Metro Power (Pty) Ltd   INV-2026-1008          R 680.00                 R 89,441.50
+22/02/2026   Cash Deposit — Branch Teller             CDT-260222                        R 5,000.00    R 94,441.50
+23/02/2026   Online Payment — Makro Holdings Ltd      PO-45198             R 3,400.00                 R 91,041.50
+24/02/2026   Card Purchase — Staples Business Centre  POS-02345              R 445.00                 R 90,596.50
+24/02/2026   Online Payment — Toolpro Distributors C  INV-2026-1009        R 2,900.00                 R 87,696.50
+25/02/2026   Standard Bank ATM Withdrawal (Midrand A  ATM-260225           R 1,500.00                 R 86,196.50
+25/02/2026   DebiCheck — Afrihost Business ADSL       DO-2026-NET01          R 299.00                 R 85,897.50
+26/02/2026   Online Payment — Gauteng Freight (Pty)   GF-79012             R 1,100.00                 R 84,797.50
+27/02/2026   Online Payment — Hardware City CC        INV-2026-1010          R 760.00                 R 84,037.50
+28/02/2026   Monthly Account Maintenance Fee          FEE-MNTHLY             R 210.00                 R 83,827.50
+28/02/2026   Cash Deposit Fee                         FEE-CASH               R 160.00                 R 83,667.50
+28/02/2026   Electronic Payment Fee                   FEE-EFT                R 120.00                 R 83,547.50
+28/02/2026   Standard Bank ATM Cash Fee               FEE-ATM                R 196.00                 R 83,351.50
+28/02/2026   Debit Order Collection Fee               FEE-DEBIT               R 30.00                 R 83,321.50
+28/02/2026   SMS Alert Fee                            FEE-SMS                  R 6.00                 R 83,315.50
+────────────────────────────────────────────────────────────────────────────────────────────────────
+Closing Balance:                                                                    R      83,315.50
+
+════════════════════════════════════════════════════════════════════════════════════════════════════
+                                    MONTHLY BANKING FEE SUMMARY                                     
+────────────────────────────────────────────────────────────────────────────────────────────────────
+  Monthly Account Maintenance Fee:                                                      R     210.00
+  Cash Deposit Fee:                                                                     R     160.00
+  Electronic Payment Fee (15 payments @ R8.00):                                         R     120.00
+  Standard Bank ATM Cash Fee (4 x R1,500):                                              R     196.00
+  Debit Order Collection Fee (5 orders):                                                R      30.00
+  SMS Alert Fee (10 messages):                                                          R       6.00
+────────────────────────────────────────────────────────────────────────────────────────────────────
+  TOTAL BANKING FEES (excl. SMS):                                                       R     716.00
+────────────────────────────────────────────────────────────────────────────────────────────────────
+
+════════════════════════════════════════════════════════════════════════════════════════════════════
+                         [ OCR EXTRACTION REFERENCE — FOR INTERNAL QA USE ]                         
+────────────────────────────────────────────────────────────────────────────────────────────────────
+  Cash deposited this month       :                                                     R  20,000.00
+  EFT payments (outgoing)         :                                                               15
+  ATM withdrawals                 :                                                                4
+  Average ATM withdrawal amount   :                                                     R   1,500.00
+  Debit orders (outgoing)         :                                                                5
+────────────────────────────────────────────────────────────────────────────────────────────────────
+  Expected calculateMonthlyCost() :                                                     R     716.00
+════════════════════════════════════════════════════════════════════════════════════════════════════
+
+                                CONFIDENTIAL — FNB INTERNAL USE ONLY                                
+                     Fees exclude VAT. All amounts in South African Rand (ZAR).                     
+                  Verify current fees at fnb.co.za before presenting to customers.                  
+════════════════════════════════════════════════════════════════════════════════════════════════════

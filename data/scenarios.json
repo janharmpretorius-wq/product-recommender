@@ -1,0 +1,651 @@
+{
+  "Optique Holdings Pty Ltd": {
+    "businessName": "Optique Holdings Pty Ltd",
+    "date": "2026-04-17T09:58:52.900Z",
+    "scenarios": {
+      "approve": {
+        "assessmentId": "CA-2024-001",
+        "assessmentDate": "2024-07-26",
+        "businessName": "Optique Holdings Pty Ltd",
+        "registrationNumber": "2005/012345/07",
+        "industry": "Healthcare & Medical",
+        "turnover": "R4.0M",
+        "businessAge": "72+ months",
+        "overallDecision": "APPROVE",
+        "overallScore": 785,
+        "scoreBand": "B",
+        "scoreBandLabel": "Good Credit Risk",
+        "policyRules": [
+          {
+            "ruleId": "R001",
+            "ruleName": "Business Age Check",
+            "result": "PASS",
+            "customerMessage": "Your business has a strong trading history.",
+            "frontlineNote": "Business age exceeds minimum requirement."
+          },
+          {
+            "ruleId": "R002",
+            "ruleName": "Turnover to Credit Ratio",
+            "result": "PASS",
+            "customerMessage": "The requested credit facilities are well-aligned with your business turnover.",
+            "frontlineNote": "Total requested credit (R2.5M) is 62.5% of annual turnover (R4.0M), which is acceptable."
+          },
+          {
+            "ruleId": "R003",
+            "ruleName": "Owner Credit Score",
+            "result": "PASS",
+            "customerMessage": "The owner's credit profile is satisfactory.",
+            "frontlineNote": "Owner credit score is 680+."
+          },
+          {
+            "ruleId": "R004",
+            "ruleName": "Industry Risk Assessment",
+            "result": "PASS",
+            "customerMessage": "Your industry is considered stable.",
+            "frontlineNote": "Healthcare & Medical industry is within acceptable risk parameters."
+          },
+          {
+            "ruleId": "R005",
+            "ruleName": "Online Presence & Reputation",
+            "result": "PASS",
+            "customerMessage": "Your business has a positive online presence.",
+            "frontlineNote": "Good website, strong Google rating, and positive media mentions."
+          }
+        ],
+        "owners": [
+          {
+            "ownerName": "Leon Van Vuuren",
+            "ownerRole": "Director",
+            "idNumberMasked": "850101******",
+            "creditScore": 710,
+            "scoreBand": "B",
+            "adverseListings": 0,
+            "judgments": 0,
+            "paymentHistory": "Excellent",
+            "debtToIncomeRatio": 0.15,
+            "monthsInCredit": 120,
+            "activeAccounts": 3,
+            "accounts": [
+              {
+                "type": "Credit Card",
+                "balance": 15000,
+                "status": "Current",
+                "lateMonths": 0
+              },
+              {
+                "type": "Personal Loan",
+                "balance": 75000,
+                "status": "Current",
+                "lateMonths": 0
+              },
+              {
+                "type": "Home Loan",
+                "balance": 1200000,
+                "status": "Current",
+                "lateMonths": 0
+              }
+            ],
+            "deceasedFlag": false,
+            "fraudFlag": false,
+            "sequestrationFlag": false
+          }
+        ],
+        "productDecisions": [
+          {
+            "productName": "Gold Business Account",
+            "productCode": "fnb-gold",
+            "requestedAmount": 0,
+            "decision": "APPROVE",
+            "approvedAmount": 0,
+            "interestRate": "N/A",
+            "term": "N/A",
+            "instalment": "N/A",
+            "customerFriendlyReasons": [
+              "Suitable for businesses with significant transaction volumes."
+            ],
+            "whatToImprove": [],
+            "rateNumeric": 0,
+            "termMonths": 0,
+            "isRevolving": false
+          },
+          {
+            "productName": "Overdraft",
+            "productCode": "overdraft",
+            "requestedAmount": 500000,
+            "decision": "APPROVE",
+            "approvedAmount": 500000,
+            "interestRate": "Prime + 2%",
+            "term": "12 Months (Renewable)",
+            "instalment": "Interest Only (Monthly)",
+            "customerFriendlyReasons": [
+              "Provides flexible access to working capital.",
+              "Supports day-to-day operational needs."
+            ],
+            "whatToImprove": [
+              "Maintain consistent cash flow to manage facility."
+            ],
+            "rateNumeric": 13.75,
+            "termMonths": 12,
+            "isRevolving": true
+          },
+          {
+            "productName": "Asset Finance",
+            "productCode": "asset-finance",
+            "requestedAmount": 500000,
+            "decision": "APPROVE",
+            "approvedAmount": 500000,
+            "interestRate": "Prime + 3%",
+            "term": "48 Months",
+            "instalment": "R13,550 (approx.)",
+            "customerFriendlyReasons": [
+              "Enables acquisition of essential business assets.",
+              "Helps expand operational capacity."
+            ],
+            "whatToImprove": [
+              "Ensure timely repayment of instalments."
+            ],
+            "rateNumeric": 14.75,
+            "termMonths": 48,
+            "isRevolving": false
+          },
+          {
+            "productName": "Property Finance",
+            "productCode": "property-finance",
+            "requestedAmount": 1500000,
+            "decision": "APPROVE",
+            "approvedAmount": 1500000,
+            "interestRate": "Prime + 2.5%",
+            "term": "240 Months",
+            "instalment": "R14,438 (approx.)",
+            "customerFriendlyReasons": [
+              "Supports expansion or acquisition of business premises.",
+              "Long-term investment in business infrastructure."
+            ],
+            "whatToImprove": [
+              "Maintain property value and ensure adequate insurance."
+            ],
+            "rateNumeric": 14.25,
+            "termMonths": 240,
+            "isRevolving": false
+          },
+          {
+            "productName": "Credit Card",
+            "productCode": "credit-card",
+            "requestedAmount": 0,
+            "decision": "APPROVE",
+            "approvedAmount": 50000,
+            "interestRate": "Prime + 5%",
+            "term": "Revolving",
+            "instalment": "Minimum Payment Due",
+            "customerFriendlyReasons": [
+              "Convenient payment method for business expenses.",
+              "Helps manage short-term cash flow."
+            ],
+            "whatToImprove": [
+              "Settle balance in full monthly to avoid interest charges."
+            ],
+            "rateNumeric": 16.75,
+            "termMonths": 0,
+            "isRevolving": true
+          }
+        ],
+        "customerSummary": "Optique Holdings Pty Ltd is a well-established business in the Healthcare & Medical sector with a solid turnover and a positive market reputation. The owner demonstrates excellent personal credit management. The requested facilities are proportionate to the business's financial standing and strategic objectives.",
+        "frontlineSummary": "Approve all requested facilities for Optique Holdings Pty Ltd. The business meets all key criteria, including age, turnover, industry, and owner creditworthiness. The proposed credit limits are appropriate. Recommend the Gold Business Account for enhanced transactional services.",
+        "conversationStarters": [
+          "Congratulations on your approval! We've approved the Gold Business Account, Overdraft, Asset Finance, Property Finance, and a Credit Card for Optique Holdings Pty Ltd.",
+          "The Gold Business Account is ideal for managing your R4.0M turnover effectively.",
+          "We've approved R500,000 for Asset Finance to help you acquire new vehicles and machinery.",
+          "The R1.5 million Property Finance will assist with your expansion plans.",
+          "How do you plan to utilize the R500,000 Overdraft facility?"
+        ],
+        "reapplicationGuidance": "Continue to manage your business finances prudently, maintain excellent payment history on all facilities, and consider increasing turnover to support potential future credit limit increases."
+      },
+      "refer": {
+        "assessmentId": "CA-2024-001",
+        "assessmentDate": "2024-07-26",
+        "businessName": "Optique Holdings Pty Ltd",
+        "registrationNumber": "2005/012345/07",
+        "industry": "Healthcare & Medical",
+        "turnover": "R4.0M",
+        "businessAge": "72+ months",
+        "overallDecision": "REFER",
+        "overallScore": 585,
+        "scoreBand": "B",
+        "scoreBandLabel": "Good",
+        "policyRules": [
+          {
+            "ruleId": "WARN-001",
+            "ruleName": "Owner Credit History Check",
+            "result": "WARN",
+            "customerMessage": "One of the owners has a minor adverse listing on their credit report. We need to review this further.",
+            "frontlineNote": "Owner's credit report shows a settled judgment from 3 years ago. Requires manual review."
+          },
+          {
+            "ruleId": "WARN-002",
+            "ruleName": "Business Age and Turnover Correlation",
+            "result": "WARN",
+            "customerMessage": "The business has a strong track record, but the requested credit limits are significantly higher than typical for the stated turnover. We need to verify the detailed financial projections.",
+            "frontlineNote": "Requested limits for asset and property finance are high relative to turnover. Need to see detailed cash flow projections and asset register."
+          }
+        ],
+        "owners": [
+          {
+            "ownerName": "Leon van Vuuren",
+            "ownerRole": "Director",
+            "idNumberMasked": "850101*****",
+            "creditScore": 620,
+            "scoreBand": "B",
+            "adverseListings": 1,
+            "judgments": 1,
+            "paymentHistory": "Good",
+            "debtToIncomeRatio": 0.35,
+            "monthsInCredit": 120,
+            "activeAccounts": 5,
+            "accounts": [
+              {
+                "type": "Credit Card",
+                "balance": 15000,
+                "status": "Current",
+                "lateMonths": 0
+              },
+              {
+                "type": "Personal Loan",
+                "balance": 45000,
+                "status": "Current",
+                "lateMonths": 0
+              },
+              {
+                "type": "Home Loan",
+                "balance": 850000,
+                "status": "Current",
+                "lateMonths": 0
+              },
+              {
+                "type": "Store Card",
+                "balance": 5000,
+                "status": "Current",
+                "lateMonths": 0
+              },
+              {
+                "type": "Overdraft",
+                "balance": 0,
+                "status": "Current",
+                "lateMonths": 0
+              }
+            ],
+            "deceasedFlag": false,
+            "fraudFlag": false,
+            "sequestrationFlag": false
+          },
+          {
+            "ownerName": "Elize du Toit",
+            "ownerRole": "Director",
+            "idNumberMasked": "880515*****",
+            "creditScore": 710,
+            "scoreBand": "A",
+            "adverseListings": 0,
+            "judgments": 0,
+            "paymentHistory": "Excellent",
+            "debtToIncomeRatio": 0.2,
+            "monthsInCredit": 96,
+            "activeAccounts": 3,
+            "accounts": [
+              {
+                "type": "Credit Card",
+                "balance": 10000,
+                "status": "Current",
+                "lateMonths": 0
+              },
+              {
+                "type": "Vehicle Finance",
+                "balance": 90000,
+                "status": "Current",
+                "lateMonths": 0
+              },
+              {
+                "type": "Home Loan",
+                "balance": 600000,
+                "status": "Current",
+                "lateMonths": 0
+              }
+            ],
+            "deceasedFlag": false,
+            "fraudFlag": false,
+            "sequestrationFlag": false
+          }
+        ],
+        "productDecisions": [
+          {
+            "productName": "Gold Business Account",
+            "productCode": "fnb-gold",
+            "requestedAmount": null,
+            "decision": "APPROVE",
+            "approvedAmount": null,
+            "interestRate": "N/A",
+            "term": "N/A",
+            "instalment": "N/A",
+            "customerFriendlyReasons": [
+              "Your business turnover of R4.0M indicates a need for enhanced transactional capabilities.",
+              "The Gold Business Account offers features suitable for growing businesses."
+            ],
+            "whatToImprove": [],
+            "rateNumeric": null,
+            "termMonths": null,
+            "isRevolving": false
+          },
+          {
+            "productName": "Overdraft",
+            "productCode": "overdraft",
+            "requestedAmount": 500000,
+            "decision": "REFER",
+            "approvedAmount": null,
+            "interestRate": "Prime + 2.00%",
+            "term": "12 Months (Revolving)",
+            "instalment": "Interest Only",
+            "customerFriendlyReasons": [
+              "We need to review your detailed cash flow projections and working capital needs.",
+              "The requested overdraft limit is significant and requires further financial assessment."
+            ],
+            "whatToImprove": [
+              "Provide detailed monthly cash flow projections for the next 12-24 months.",
+              "Submit up-to-date management accounts and financial statements."
+            ],
+            "rateNumeric": 13.75,
+            "termMonths": 12,
+            "isRevolving": true
+          },
+          {
+            "productName": "Asset Finance",
+            "productCode": "asset-finance",
+            "requestedAmount": 500000,
+            "decision": "REFER",
+            "approvedAmount": null,
+            "interestRate": "Prime + 3.00%",
+            "term": "48 Months",
+            "instalment": "R13,878.76",
+            "customerFriendlyReasons": [
+              "We need to assess the specific assets to be financed and their residual value.",
+              "The requested amount requires a detailed review of your business's asset acquisition strategy and capacity."
+            ],
+            "whatToImprove": [
+              "Provide a detailed list of assets to be financed, including quotes and expected useful life.",
+              "Submit proof of ownership for existing assets that could serve as collateral."
+            ],
+            "rateNumeric": 14.75,
+            "termMonths": 48,
+            "isRevolving": false
+          },
+          {
+            "productName": "Property Finance",
+            "productCode": "property-finance",
+            "requestedAmount": 1500000,
+            "decision": "REFER",
+            "approvedAmount": null,
+            "interestRate": "Prime + 2.50%",
+            "term": "240 Months",
+            "instalment": "R17,586.34",
+            "customerFriendlyReasons": [
+              "The requested property finance amount is substantial and requires a full property valuation and detailed business plan.",
+              "We need to assess the property's suitability as collateral and your long-term repayment ability."
+            ],
+            "whatToImprove": [
+              "Provide a detailed business plan outlining how the property will be used and its contribution to revenue.",
+              "Submit a formal valuation report for the property.",
+              "Provide details of any existing bonds or encumbrances on the property."
+            ],
+            "rateNumeric": 14.25,
+            "termMonths": 240,
+            "isRevolving": false
+          },
+          {
+            "productName": "Credit Card",
+            "productCode": "credit-card",
+            "requestedAmount": null,
+            "decision": "APPROVE",
+            "approvedAmount": 50000,
+            "interestRate": "Prime + 5.00%",
+            "term": "Revolving",
+            "instalment": "Minimum Payment Due",
+            "customerFriendlyReasons": [
+              "Your business has a good credit profile, making you eligible for a business credit card.",
+              "A credit card offers flexibility for day-to-day expenses and supplier payments."
+            ],
+            "whatToImprove": [],
+            "rateNumeric": 16.75,
+            "termMonths": null,
+            "isRevolving": true
+          }
+        ],
+        "customerSummary": "Optique Holdings Pty Ltd is a well-established business in the Healthcare & Medical sector with a significant annual turnover of R4.0M. The business has a positive online presence and has been operating for over 6 years. While some products are approved, the significant requests for overdraft and asset/property finance require further investigation due to their scale relative to turnover and a minor adverse listing on one owner's credit profile.",
+        "frontlineSummary": "The business is generally strong, but the large credit requests for asset and property finance, coupled with a minor adverse listing on one owner, necessitate a REFER decision. Recommend discussing the need for detailed financial projections, asset details, and property valuations. The Gold Business Account and a credit card are approved.",
+        "conversationStarters": [
+          "Can you tell us more about the specific assets you intend to purchase with the R500,000 asset finance?",
+          "What is the intended use of the R1.5 million property finance, and what is the current valuation of the property?",
+          "Could you provide us with detailed cash flow projections for the next 12-24 months to support the overdraft request?",
+          "We noticed a minor adverse listing on one of the owner's credit reports. Can you provide context for this?"
+        ],
+        "reapplicationGuidance": "To improve the chances of approval for the overdraft, asset finance, and property finance, please provide detailed financial projections, specific asset details, property valuations, and address the minor adverse listing on the owner's credit report. Ensure management accounts are up-to-date."
+      },
+      "decline": {
+        "assessmentId": "CA-2024-07-18-001",
+        "assessmentDate": "2024-07-18",
+        "businessName": "Optique Holdings Pty Ltd",
+        "registrationNumber": "2005/012345/07",
+        "industry": "Healthcare & Medical",
+        "turnover": "R4.0M",
+        "businessAge": "72+ months",
+        "overallDecision": "DECLINE",
+        "overallScore": 0,
+        "scoreBand": "E",
+        "scoreBandLabel": "High Risk",
+        "policyRules": [
+          {
+            "ruleId": "R001",
+            "ruleName": "Minimum Credit Score Check",
+            "result": "FAIL",
+            "customerMessage": "Your business's overall credit profile does not meet our minimum requirements at this time.",
+            "frontlineNote": "Overall credit score below minimum threshold."
+          },
+          {
+            "ruleId": "R002",
+            "ruleName": "Director Creditworthiness",
+            "result": "FAIL",
+            "customerMessage": "One or more directors' personal credit profiles require improvement before we can consider lending.",
+            "frontlineNote": "Director 1 (ID: 850101xxxxxx) has a poor payment history and high debt-to-income ratio."
+          }
+        ],
+        "owners": [
+          {
+            "ownerName": "Leon Van Vuuren",
+            "ownerRole": "Director",
+            "idNumberMasked": "850101xxxxxx",
+            "creditScore": 350,
+            "scoreBand": "D",
+            "adverseListings": 2,
+            "judgments": 1,
+            "paymentHistory": "Poor",
+            "debtToIncomeRatio": 0.65,
+            "monthsInCredit": 60,
+            "activeAccounts": 5,
+            "accounts": [
+              {
+                "type": "Personal Loan",
+                "balance": 85000,
+                "status": "Late",
+                "lateMonths": 2
+              },
+              {
+                "type": "Credit Card",
+                "balance": 45000,
+                "status": "Current",
+                "lateMonths": 0
+              },
+              {
+                "type": "Home Loan",
+                "balance": 1200000,
+                "status": "Current",
+                "lateMonths": 0
+              }
+            ],
+            "deceasedFlag": false,
+            "fraudFlag": false,
+            "sequestrationFlag": false
+          },
+          {
+            "ownerName": "Elize van der Merwe",
+            "ownerRole": "Director",
+            "idNumberMasked": "880515xxxxxx",
+            "creditScore": 680,
+            "scoreBand": "B",
+            "adverseListings": 0,
+            "judgments": 0,
+            "paymentHistory": "Good",
+            "debtToIncomeRatio": 0.3,
+            "monthsInCredit": 120,
+            "activeAccounts": 3,
+            "accounts": [
+              {
+                "type": "Credit Card",
+                "balance": 15000,
+                "status": "Current",
+                "lateMonths": 0
+              },
+              {
+                "type": "Vehicle Finance",
+                "balance": 90000,
+                "status": "Current",
+                "lateMonths": 0
+              }
+            ],
+            "deceasedFlag": false,
+            "fraudFlag": false,
+            "sequestrationFlag": false
+          }
+        ],
+        "productDecisions": [
+          {
+            "productName": "fnb-gold",
+            "productCode": "ACC-GOLD",
+            "requestedAmount": 0,
+            "decision": "DECLINE",
+            "approvedAmount": 0,
+            "interestRate": "N/A",
+            "term": "N/A",
+            "instalment": "N/A",
+            "customerFriendlyReasons": [
+              "The business's current credit profile does not meet our lending criteria."
+            ],
+            "whatToImprove": [
+              "Improve the personal credit scores of all directors.",
+              "Settle outstanding judgments and reduce adverse listings.",
+              "Demonstrate a consistent positive payment history across all credit facilities."
+            ],
+            "rateNumeric": 0,
+            "termMonths": 0,
+            "isRevolving": true
+          },
+          {
+            "productName": "overdraft",
+            "productCode": "OD-500K",
+            "requestedAmount": 500000,
+            "decision": "DECLINE",
+            "approvedAmount": 0,
+            "interestRate": "N/A",
+            "term": "N/A",
+            "instalment": "N/A",
+            "customerFriendlyReasons": [
+              "The business's current credit profile does not meet our lending criteria.",
+              "Insufficient collateral or security offered for the requested amount."
+            ],
+            "whatToImprove": [
+              "Improve the personal credit scores of all directors.",
+              "Settle outstanding judgments and reduce adverse listings.",
+              "Provide additional collateral or security for the overdraft facility.",
+              "Demonstrate a consistent positive payment history across all credit facilities."
+            ],
+            "rateNumeric": 0,
+            "termMonths": 0,
+            "isRevolving": true
+          },
+          {
+            "productName": "asset-finance",
+            "productCode": "AF-500K",
+            "requestedAmount": 500000,
+            "decision": "DECLINE",
+            "approvedAmount": 0,
+            "interestRate": "N/A",
+            "term": "N/A",
+            "instalment": "N/A",
+            "customerFriendlyReasons": [
+              "The business's current credit profile does not meet our lending criteria.",
+              "The requested loan amount exceeds acceptable risk parameters given the business's financial standing and director credit profiles."
+            ],
+            "whatToImprove": [
+              "Improve the personal credit scores of all directors.",
+              "Settle outstanding judgments and reduce adverse listings.",
+              "Demonstrate a consistent positive payment history across all credit facilities.",
+              "Consider a smaller asset finance request initially, or provide a larger deposit."
+            ],
+            "rateNumeric": 0,
+            "termMonths": 0,
+            "isRevolving": false
+          },
+          {
+            "productName": "property-finance",
+            "productCode": "PF-1500K",
+            "requestedAmount": 1500000,
+            "decision": "DECLINE",
+            "approvedAmount": 0,
+            "interestRate": "N/A",
+            "term": "N/A",
+            "instalment": "N/A",
+            "customerFriendlyReasons": [
+              "The business's current credit profile does not meet our lending criteria.",
+              "The requested loan amount is too high relative to the business's turnover and director credit profiles.",
+              "Insufficient collateral or security offered for the requested amount."
+            ],
+            "whatToImprove": [
+              "Improve the personal credit scores of all directors significantly.",
+              "Settle all outstanding judgments and adverse listings.",
+              "Demonstrate a consistent positive payment history across all credit facilities.",
+              "Provide a substantial deposit or additional unencumbered property as security.",
+              "Consider a smaller property finance request initially."
+            ],
+            "rateNumeric": 0,
+            "termMonths": 0,
+            "isRevolving": false
+          },
+          {
+            "productName": "credit-card",
+            "productCode": "CC-BUS",
+            "requestedAmount": 0,
+            "decision": "DECLINE",
+            "approvedAmount": 0,
+            "interestRate": "N/A",
+            "term": "N/A",
+            "instalment": "N/A",
+            "customerFriendlyReasons": [
+              "The business's current credit profile does not meet our lending criteria."
+            ],
+            "whatToImprove": [
+              "Improve the personal credit scores of all directors.",
+              "Settle outstanding judgments and reduce adverse listings.",
+              "Demonstrate a consistent positive payment history across all credit facilities."
+            ],
+            "rateNumeric": 0,
+            "termMonths": 0,
+            "isRevolving": true
+          }
+        ],
+        "customerSummary": "Optique Holdings Pty Ltd, a healthcare and medical business with R4.0M turnover and over 72 months in operation, has been declined for all requested products. The primary reasons for decline are the poor personal credit profile of one of the directors (Leon Van Vuuren), evidenced by adverse listings, judgments, and a poor payment history, as well as the overall business credit risk not meeting minimum requirements. The requested loan amounts for asset and property finance were also deemed too high relative to the business's current financial standing and director creditworthiness.",
+        "frontlineSummary": "Client declined across all products due to director's poor credit profile (adverse listings, judgments, poor payment history) and overall business risk. Director Van Vuuren's profile is the main concern. Requested amounts for asset and property finance are too high given the risk. Recommend focusing on improving director's credit first.",
+        "conversationStarters": [
+          "We understand this may be disappointing. Can we discuss the specific reasons for the decline in more detail?",
+          "To reapply in the future, the key focus would be on improving the personal credit standing of Mr. Leon Van Vuuren.",
+          "Would you be interested in exploring alternative solutions or perhaps a smaller facility once the credit profile has improved?"
+        ],
+        "reapplicationGuidance": "To be considered for credit facilities in the future, Optique Holdings Pty Ltd and its directors must address the following: 1. **Director Credit Improvement:** Mr. Leon Van Vuuren needs to actively work on improving his personal credit score. This includes settling outstanding judgments, clearing adverse listings, and establishing a consistent history of on-time payments for at least 6-12 months. 2. **Business Financial Health:** While the turnover is noted, the overall business credit assessment is impacted by director creditworthiness. Maintaining strong financial records and demonstrating consistent profitability will be important. 3. **Loan Amount Justification:** Future applications, particularly for asset and property finance, should be more closely aligned with the business's demonstrated capacity and the improved credit profiles of its directors. Consider starting with smaller, more manageable requests."
+      }
+    }
+  }
+}
